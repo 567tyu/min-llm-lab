@@ -1,0 +1,9 @@
+{
+  "steps": 600,
+  "seq": 384,
+  "lr": 0.0002,
+  "lora_r": 32,
+  "layers_from": 16,
+  "final_avg10_loss": 3.9270200967788695,
+  "tokens_seen": 230400
+}

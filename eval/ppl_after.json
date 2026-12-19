@@ -1,0 +1,6 @@
+{
+  "adapter": "out/lora_books",
+  "chunks": 60,
+  "avg_nll": 4.136962191513161,
+  "ppl": 62.61232799301871
+}
